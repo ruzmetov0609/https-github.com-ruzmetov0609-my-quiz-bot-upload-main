@@ -1,0 +1,22 @@
+{
+  "name": "quiz-telegram-bot",
+  "version": "1.0.0",
+  "description": "Quiz Pilot Bot",
+  "main": "index.js",
+  "engines": {
+    "node": "16"
+  },
+  "scripts": {
+    "serve": "firebase emulators:start --only functions",
+    "shell": "firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "dependencies": {
+    "firebase-admin": "^11.5.0",
+    "firebase-functions": "^4.2.0",
+    "node-telegram-bot-api": "^0.61.0",
+    "node-fetch": "^2.6.9"
+  }
+}

@@ -1,0 +1,22 @@
+[debug] [2026-06-14T18:26:41.934Z] ----------------------------------------------------------------------
+[debug] [2026-06-14T18:26:41.938Z] Command:       /usr/local/bin/node /home/.npm/_npx/7750544ccf494d8b/node_modules/.bin/firebase init
+[debug] [2026-06-14T18:26:41.939Z] CLI Version:   15.20.0
+[debug] [2026-06-14T18:26:41.940Z] Platform:      linux
+[debug] [2026-06-14T18:26:41.940Z] Node Version:  v22.22.3
+[debug] [2026-06-14T18:26:41.941Z] Time:          Sun Jun 14 2026 23:26:41 GMT+0500 (Uzbekistan Standard Time)
+[debug] [2026-06-14T18:26:41.942Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-06-14T18:26:41.952Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  /home/projects/stackblitz-starters-xpmlrrkh
+
+[debug] [2026-06-14T18:26:49.253Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2026-06-14T18:26:49.256Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
